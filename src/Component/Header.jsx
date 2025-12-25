@@ -8,7 +8,7 @@ const Header = () => {
 
                 <Link href="/" className='flex items-center'>
                     <p className='text-6xl'>❄️</p>
-                    <span className='text-2xl font-bold'>Dev-Story</span>
+                    <span className='text-2xl font-bold'>CARExyz</span>
                 </Link>
 
                 <div className='flex gap-4'>
